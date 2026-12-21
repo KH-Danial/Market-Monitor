@@ -1,203 +1,107 @@
 {
-  "timestamp": "2026-12-21 20:14 (IRST)",
+  "timestamp": "2026-12-22 02:46 (IRST)",
   "top_gainers": [
     {
-      "name": "B2",
-      "current_price": 0.456,
-      "previous_price": 0.4242,
-      "change_percent": 7.4965
+      "name": "PIEVERSE",
+      "current_price": 3.8568,
+      "previous_price": 3.6814,
+      "change_percent": 4.7645
     },
     {
-      "name": "BTT",
-      "current_price": 3.915e-07,
-      "previous_price": 3.756e-07,
-      "change_percent": 4.2332
+      "name": "FIL",
+      "current_price": 0.4491,
+      "previous_price": 0.4344,
+      "change_percent": 3.384
     },
     {
-      "name": "PORTAL",
-      "current_price": 0.015001,
-      "previous_price": 0.014574,
-      "change_percent": 2.9299
+      "name": "ICP",
+      "current_price": 1.4393,
+      "previous_price": 1.4101,
+      "change_percent": 2.0708
     },
     {
-      "name": "UNGON",
-      "current_price": 10.152,
-      "previous_price": 9.945,
-      "change_percent": 2.0814
+      "name": "NOT",
+      "current_price": 0.0002774,
+      "previous_price": 0.000272,
+      "change_percent": 1.9853
     },
     {
-      "name": "AAPLX",
-      "current_price": 341.18,
-      "previous_price": 336.9,
-      "change_percent": 1.2704
+      "name": "INJ",
+      "current_price": 4.927,
+      "previous_price": 4.832,
+      "change_percent": 1.9661
     }
   ],
   "top_losers": [
     {
+      "name": "PORTAL",
+      "current_price": 0.014696,
+      "previous_price": 0.015001,
+      "change_percent": -2.0332
+    },
+    {
+      "name": "PUMP",
+      "current_price": 0.002607,
+      "previous_price": 0.002648,
+      "change_percent": -1.5483
+    },
+    {
+      "name": "ZEC",
+      "current_price": 613.33,
+      "previous_price": 622.61,
+      "change_percent": -1.4905
+    },
+    {
       "name": "ONDO",
-      "current_price": 0.15402,
-      "previous_price": 0.18524,
-      "change_percent": -16.8538
+      "current_price": 0.15179,
+      "previous_price": 0.15402,
+      "change_percent": -1.4479
     },
     {
-      "name": "VET",
-      "current_price": 0.004315,
-      "previous_price": 0.004602,
-      "change_percent": -6.2364
-    },
-    {
-      "name": "COMP",
-      "current_price": 9.29,
-      "previous_price": 9.89,
-      "change_percent": -6.0667
-    },
-    {
-      "name": "ARB",
-      "current_price": 0.10339,
-      "previous_price": 0.10925,
-      "change_percent": -5.3638
-    },
-    {
-      "name": "PONS",
-      "current_price": 0.14222,
-      "previous_price": 0.15022,
-      "change_percent": -5.3255
+      "name": "PI",
+      "current_price": 0.05132,
+      "previous_price": 0.05204,
+      "change_percent": -1.3836
     }
   ],
   "volatile": [
     {
-      "name": "ONDO",
-      "current_price": 0.15402,
-      "previous_price": 0.18524,
-      "change_percent": -16.8538
+      "name": "PIEVERSE",
+      "current_price": 3.8568,
+      "previous_price": 3.6814,
+      "change_percent": 4.7645
     },
     {
-      "name": "B2",
-      "current_price": 0.456,
-      "previous_price": 0.4242,
-      "change_percent": 7.4965
+      "name": "FIL",
+      "current_price": 0.4491,
+      "previous_price": 0.4344,
+      "change_percent": 3.384
     },
     {
-      "name": "VET",
-      "current_price": 0.004315,
-      "previous_price": 0.004602,
-      "change_percent": -6.2364
+      "name": "ICP",
+      "current_price": 1.4393,
+      "previous_price": 1.4101,
+      "change_percent": 2.0708
     },
     {
-      "name": "COMP",
-      "current_price": 9.29,
-      "previous_price": 9.89,
-      "change_percent": -6.0667
-    },
-    {
-      "name": "ARB",
-      "current_price": 0.10339,
-      "previous_price": 0.10925,
-      "change_percent": -5.3638
-    },
-    {
-      "name": "PONS",
-      "current_price": 0.14222,
-      "previous_price": 0.15022,
-      "change_percent": -5.3255
-    },
-    {
-      "name": "PUMP",
-      "current_price": 0.002648,
-      "previous_price": 0.00279,
-      "change_percent": -5.0896
-    },
-    {
-      "name": "BAT",
-      "current_price": 0.06,
-      "previous_price": 0.06303,
-      "change_percent": -4.8072
-    },
-    {
-      "name": "ALGO",
-      "current_price": 0.09856,
-      "previous_price": 0.10343,
-      "change_percent": -4.7085
-    },
-    {
-      "name": "NOT",
-      "current_price": 0.000272,
-      "previous_price": 0.0002854,
-      "change_percent": -4.6952
-    },
-    {
-      "name": "ZRO",
-      "current_price": 0.648,
-      "previous_price": 0.6797,
-      "change_percent": -4.6638
-    },
-    {
-      "name": "ZEC",
-      "current_price": 622.61,
-      "previous_price": 652.45,
-      "change_percent": -4.5735
-    },
-    {
-      "name": "QNT",
-      "current_price": 115.93,
-      "previous_price": 121.32,
-      "change_percent": -4.4428
-    },
-    {
-      "name": "GRAM",
-      "current_price": 0.7213,
-      "previous_price": 0.7544,
-      "change_percent": -4.3876
-    },
-    {
-      "name": "ETC",
-      "current_price": 4.755,
-      "previous_price": 4.971,
-      "change_percent": -4.3452
-    },
-    {
-      "name": "BTT",
-      "current_price": 3.915e-07,
-      "previous_price": 3.756e-07,
-      "change_percent": 4.2332
-    },
-    {
-      "name": "NEAR",
-      "current_price": 2.204,
-      "previous_price": 2.299,
-      "change_percent": -4.1322
-    },
-    {
-      "name": "DOT",
-      "current_price": 0.5507,
-      "previous_price": 0.5743,
-      "change_percent": -4.1094
-    },
-    {
-      "name": "HBAR",
-      "current_price": 0.04488,
-      "previous_price": 0.0468,
-      "change_percent": -4.1026
-    },
-    {
-      "name": "SAND",
-      "current_price": 0.02775,
-      "previous_price": 0.02892,
-      "change_percent": -4.0456
+      "name": "PORTAL",
+      "current_price": 0.014696,
+      "previous_price": 0.015001,
+      "change_percent": -2.0332
     }
   ],
   "all_changes": {
     "BTC": {
       "name": "BTC",
-      "current_price": 45144.9,
-      "previous_price": 45862.4,
-      "change_percent": -1.5645
+      "current_price": 45012.7,
+      "previous_price": 45144.9,
+      "change_percent": -0.2928
     },
     "ETH": {
       "name": "ETH",
-      "current_price": 1478.93,
-      "previous_price": 1519.11,
-      "change_percent": -2.645
+      "current_price": 1480.58,
+      "previous_price": 1478.93,
+      "change_percent": 0.1116
     },
     "USDT": {
       "name": "USDT",
@@ -207,141 +111,141 @@
     },
     "DOGE": {
       "name": "DOGE",
-      "current_price": 0.04776,
-      "previous_price": 0.04859,
-      "change_percent": -1.7082
+      "current_price": 0.04768,
+      "previous_price": 0.04776,
+      "change_percent": -0.1675
     },
     "SHIB": {
       "name": "SHIB",
-      "current_price": 3.094e-06,
-      "previous_price": 3.179e-06,
-      "change_percent": -2.6738
+      "current_price": 3.127e-06,
+      "previous_price": 3.094e-06,
+      "change_percent": 1.0666
     },
     "SOL": {
       "name": "SOL",
-      "current_price": 57.6,
-      "previous_price": 59.24,
-      "change_percent": -2.7684
+      "current_price": 57.95,
+      "previous_price": 57.6,
+      "change_percent": 0.6076
     },
     "CHZ": {
       "name": "CHZ",
-      "current_price": 0.006501,
-      "previous_price": 0.006606,
-      "change_percent": -1.5895
+      "current_price": 0.006413,
+      "previous_price": 0.006501,
+      "change_percent": -1.3536
     },
     "BNB": {
       "name": "BNB",
-      "current_price": 440.7,
-      "previous_price": 446.8,
-      "change_percent": -1.3653
+      "current_price": 440.8,
+      "previous_price": 440.7,
+      "change_percent": 0.0227
     },
     "ETC": {
       "name": "ETC",
-      "current_price": 4.755,
-      "previous_price": 4.971,
-      "change_percent": -4.3452
+      "current_price": 4.783,
+      "previous_price": 4.755,
+      "change_percent": 0.5889
     },
     "ADA": {
       "name": "ADA",
-      "current_price": 0.12595,
-      "previous_price": 0.13071,
-      "change_percent": -3.6416
+      "current_price": 0.12597,
+      "previous_price": 0.12595,
+      "change_percent": 0.0159
     },
     "XRP": {
       "name": "XRP",
-      "current_price": 0.7505,
-      "previous_price": 0.7701,
-      "change_percent": -2.5451
+      "current_price": 0.7536,
+      "previous_price": 0.7505,
+      "change_percent": 0.4131
     },
     "FIL": {
       "name": "FIL",
-      "current_price": 0.4344,
-      "previous_price": 0.4444,
-      "change_percent": -2.2502
+      "current_price": 0.4491,
+      "previous_price": 0.4344,
+      "change_percent": 3.384
     },
     "NEAR": {
       "name": "NEAR",
-      "current_price": 2.204,
-      "previous_price": 2.299,
-      "change_percent": -4.1322
+      "current_price": 2.175,
+      "previous_price": 2.204,
+      "change_percent": -1.3158
     },
     "AVAX": {
       "name": "AVAX",
-      "current_price": 5.746,
-      "previous_price": 5.958,
-      "change_percent": -3.5582
+      "current_price": 5.73,
+      "previous_price": 5.746,
+      "change_percent": -0.2785
     },
     "DOT": {
       "name": "DOT",
-      "current_price": 0.5507,
-      "previous_price": 0.5743,
-      "change_percent": -4.1094
+      "current_price": 0.5512,
+      "previous_price": 0.5507,
+      "change_percent": 0.0908
     },
     "SAND": {
       "name": "SAND",
-      "current_price": 0.02775,
-      "previous_price": 0.02892,
-      "change_percent": -4.0456
+      "current_price": 0.02769,
+      "previous_price": 0.02775,
+      "change_percent": -0.2162
     },
     "LINK": {
       "name": "LINK",
-      "current_price": 7.663,
-      "previous_price": 7.844,
-      "change_percent": -2.3075
+      "current_price": 7.677,
+      "previous_price": 7.663,
+      "change_percent": 0.1827
     },
     "TRX": {
       "name": "TRX",
-      "current_price": 0.2801,
-      "previous_price": 0.2799,
-      "change_percent": 0.0715
+      "current_price": 0.2779,
+      "previous_price": 0.2801,
+      "change_percent": -0.7854
     },
     "UNI": {
       "name": "UNI",
-      "current_price": 4.28,
-      "previous_price": 4.444,
-      "change_percent": -3.6904
+      "current_price": 4.29,
+      "previous_price": 4.28,
+      "change_percent": 0.2336
     },
     "LTC": {
       "name": "LTC",
-      "current_price": 41.61,
-      "previous_price": 42.42,
-      "change_percent": -1.9095
+      "current_price": 41.54,
+      "previous_price": 41.61,
+      "change_percent": -0.1682
     },
     "ATOM": {
       "name": "ATOM",
-      "current_price": 0.902,
-      "previous_price": 0.928,
-      "change_percent": -2.8017
+      "current_price": 0.8989,
+      "previous_price": 0.902,
+      "change_percent": -0.3437
     },
     "AAVE": {
       "name": "AAVE",
-      "current_price": 91.57,
-      "previous_price": 94.04,
-      "change_percent": -2.6265
+      "current_price": 91.76,
+      "previous_price": 91.57,
+      "change_percent": 0.2075
     },
     "INJ": {
       "name": "INJ",
-      "current_price": 4.832,
-      "previous_price": 5.01,
-      "change_percent": -3.5529
+      "current_price": 4.927,
+      "previous_price": 4.832,
+      "change_percent": 1.9661
     },
     "MANA": {
       "name": "MANA",
-      "current_price": 0.04629,
-      "previous_price": 0.04784,
-      "change_percent": -3.24
+      "current_price": 0.04679,
+      "previous_price": 0.04629,
+      "change_percent": 1.0801
     },
     "ONE": {
       "name": "ONE",
-      "current_price": 0.0008285,
-      "previous_price": 0.0008587,
-      "change_percent": -3.5169
+      "current_price": 0.0008419,
+      "previous_price": 0.0008285,
+      "change_percent": 1.6174
     },
     "GRT": {
       "name": "GRT",
-      "current_price": 0.0137,
-      "previous_price": 0.014189,
-      "change_percent": -3.4463
+      "current_price": 0.013777,
+      "previous_price": 0.0137,
+      "change_percent": 0.562
     },
     "ZIL": {
       "name": "ZIL",
@@ -351,375 +255,375 @@
     },
     "CRV": {
       "name": "CRV",
-      "current_price": 0.12824,
-      "previous_price": 0.13316,
-      "change_percent": -3.6948
+      "current_price": 0.12891,
+      "previous_price": 0.12824,
+      "change_percent": 0.5225
     },
     "VET": {
       "name": "VET",
-      "current_price": 0.004315,
-      "previous_price": 0.004602,
-      "change_percent": -6.2364
+      "current_price": 0.004378,
+      "previous_price": 0.004315,
+      "change_percent": 1.46
     },
     "ZEC": {
       "name": "ZEC",
-      "current_price": 622.61,
-      "previous_price": 652.45,
-      "change_percent": -4.5735
+      "current_price": 613.33,
+      "previous_price": 622.61,
+      "change_percent": -1.4905
     },
     "ALGO": {
       "name": "ALGO",
-      "current_price": 0.09856,
-      "previous_price": 0.10343,
-      "change_percent": -4.7085
+      "current_price": 0.09858,
+      "previous_price": 0.09856,
+      "change_percent": 0.0203
     },
     "ICP": {
       "name": "ICP",
-      "current_price": 1.4101,
-      "previous_price": 1.4626,
-      "change_percent": -3.5895
+      "current_price": 1.4393,
+      "previous_price": 1.4101,
+      "change_percent": 2.0708
     },
     "RLC": {
       "name": "RLC",
-      "current_price": 0.2822,
-      "previous_price": 0.2884,
-      "change_percent": -2.1498
+      "current_price": 0.2784,
+      "previous_price": 0.2822,
+      "change_percent": -1.3466
     },
     "BCH": {
       "name": "BCH",
-      "current_price": 173.57,
-      "previous_price": 180.7,
-      "change_percent": -3.9458
+      "current_price": 175.91,
+      "previous_price": 173.57,
+      "change_percent": 1.3482
     },
     "COMP": {
       "name": "COMP",
-      "current_price": 9.29,
-      "previous_price": 9.89,
-      "change_percent": -6.0667
+      "current_price": 9.391,
+      "previous_price": 9.29,
+      "change_percent": 1.0872
     },
     "XLM": {
       "name": "XLM",
-      "current_price": 0.11135,
-      "previous_price": 0.11365,
-      "change_percent": -2.0238
+      "current_price": 0.11144,
+      "previous_price": 0.11135,
+      "change_percent": 0.0808
     },
     "QNT": {
       "name": "QNT",
-      "current_price": 115.93,
-      "previous_price": 121.32,
-      "change_percent": -4.4428
+      "current_price": 116.2,
+      "previous_price": 115.93,
+      "change_percent": 0.2329
     },
     "WIN": {
       "name": "WIN",
-      "current_price": 6.41e-05,
-      "previous_price": 6.449e-05,
-      "change_percent": -0.6047
+      "current_price": 6.366e-05,
+      "previous_price": 6.41e-05,
+      "change_percent": -0.6864
     },
     "HBAR": {
       "name": "HBAR",
-      "current_price": 0.04488,
-      "previous_price": 0.0468,
-      "change_percent": -4.1026
+      "current_price": 0.04518,
+      "previous_price": 0.04488,
+      "change_percent": 0.6684
     },
     "CAKE": {
       "name": "CAKE",
-      "current_price": 1.4076,
-      "previous_price": 1.425,
-      "change_percent": -1.2211
+      "current_price": 1.4059,
+      "previous_price": 1.4076,
+      "change_percent": -0.1208
     },
     "DASH": {
       "name": "DASH",
-      "current_price": 27.81,
-      "previous_price": 28.7,
-      "change_percent": -3.101
+      "current_price": 27.75,
+      "previous_price": 27.81,
+      "change_percent": -0.2157
     },
     "BAT": {
       "name": "BAT",
-      "current_price": 0.06,
-      "previous_price": 0.06303,
-      "change_percent": -4.8072
+      "current_price": 0.06082,
+      "previous_price": 0.06,
+      "change_percent": 1.3667
     },
     "RENDER": {
       "name": "RENDER",
-      "current_price": 1.006,
-      "previous_price": 1.0459,
-      "change_percent": -3.8149
+      "current_price": 1.0065,
+      "previous_price": 1.006,
+      "change_percent": 0.0497
     },
     "ZRO": {
       "name": "ZRO",
-      "current_price": 0.648,
-      "previous_price": 0.6797,
-      "change_percent": -4.6638
+      "current_price": 0.6397,
+      "previous_price": 0.648,
+      "change_percent": -1.2809
     },
     "ARB": {
       "name": "ARB",
-      "current_price": 0.10339,
-      "previous_price": 0.10925,
-      "change_percent": -5.3638
+      "current_price": 0.10362,
+      "previous_price": 0.10339,
+      "change_percent": 0.2225
     },
     "CRCLX": {
       "name": "CRCLX",
-      "current_price": 46.82,
-      "previous_price": 46.57,
-      "change_percent": 0.5368
+      "current_price": 46.77,
+      "previous_price": 46.82,
+      "change_percent": -0.1068
     },
     "NVDAX": {
       "name": "NVDAX",
-      "current_price": 141.62,
-      "previous_price": 144.1,
-      "change_percent": -1.721
+      "current_price": 141.97,
+      "previous_price": 141.62,
+      "change_percent": 0.2471
     },
     "PIEVERSE": {
       "name": "PIEVERSE",
-      "current_price": 3.6814,
-      "previous_price": 3.8217,
-      "change_percent": -3.6711
+      "current_price": 3.8568,
+      "previous_price": 3.6814,
+      "change_percent": 4.7645
     },
     "EVAA": {
       "name": "EVAA",
-      "current_price": 0.4607,
-      "previous_price": 0.4562,
-      "change_percent": 0.9864
+      "current_price": 0.4556,
+      "previous_price": 0.4607,
+      "change_percent": -1.107
     },
     "AAPLX": {
       "name": "AAPLX",
-      "current_price": 341.18,
-      "previous_price": 336.9,
-      "change_percent": 1.2704
+      "current_price": 342.91,
+      "previous_price": 341.18,
+      "change_percent": 0.5071
     },
     "PUMP": {
       "name": "PUMP",
-      "current_price": 0.002648,
-      "previous_price": 0.00279,
-      "change_percent": -5.0896
+      "current_price": 0.002607,
+      "previous_price": 0.002648,
+      "change_percent": -1.5483
     },
     "FLOKI": {
       "name": "FLOKI",
-      "current_price": 1.5207e-05,
-      "previous_price": 1.5678e-05,
-      "change_percent": -3.0042
+      "current_price": 1.5297e-05,
+      "previous_price": 1.5207e-05,
+      "change_percent": 0.5918
     },
     "POL": {
       "name": "POL",
-      "current_price": 0.05604,
-      "previous_price": 0.05831,
-      "change_percent": -3.893
+      "current_price": 0.05634,
+      "previous_price": 0.05604,
+      "change_percent": 0.5353
     },
     "ASTER": {
       "name": "ASTER",
-      "current_price": 0.386,
-      "previous_price": 0.389,
-      "change_percent": -0.7712
+      "current_price": 0.3864,
+      "previous_price": 0.386,
+      "change_percent": 0.1036
     },
     "UNGON": {
       "name": "UNGON",
-      "current_price": 10.152,
-      "previous_price": 9.945,
-      "change_percent": 2.0814
+      "current_price": 10.272,
+      "previous_price": 10.152,
+      "change_percent": 1.182
     },
     "BTT": {
       "name": "BTT",
-      "current_price": 3.915e-07,
-      "previous_price": 3.756e-07,
-      "change_percent": 4.2332
+      "current_price": 3.936e-07,
+      "previous_price": 3.915e-07,
+      "change_percent": 0.5364
     },
     "WLD": {
       "name": "WLD",
-      "current_price": 0.23241,
-      "previous_price": 0.24168,
-      "change_percent": -3.8357
+      "current_price": 0.23696,
+      "previous_price": 0.23241,
+      "change_percent": 1.9577
     },
     "TSLAX": {
       "name": "TSLAX",
-      "current_price": 394.52,
-      "previous_price": 402.73,
-      "change_percent": -2.0386
+      "current_price": 393.39,
+      "previous_price": 394.52,
+      "change_percent": -0.2864
     },
     "METAX": {
       "name": "METAX",
-      "current_price": 730.41,
-      "previous_price": 727.7,
-      "change_percent": 0.3724
+      "current_price": 725.19,
+      "previous_price": 730.41,
+      "change_percent": -0.7147
     },
     "USOON": {
       "name": "USOON",
-      "current_price": 136.09,
-      "previous_price": 135.1,
-      "change_percent": 0.7328
+      "current_price": 138.76,
+      "previous_price": 136.09,
+      "change_percent": 1.9619
     },
     "XAUT": {
       "name": "XAUT",
-      "current_price": 3613.93,
-      "previous_price": 3637.63,
-      "change_percent": -0.6515
+      "current_price": 3610.82,
+      "previous_price": 3613.93,
+      "change_percent": -0.0861
     },
     "SLVON": {
       "name": "SLVON",
-      "current_price": 38.1,
-      "previous_price": 38.74,
-      "change_percent": -1.652
+      "current_price": 38.05,
+      "previous_price": 38.1,
+      "change_percent": -0.1312
     },
     "GT": {
       "name": "GT",
       "current_price": 6.17,
-      "previous_price": 6.31,
-      "change_percent": -2.2187
+      "previous_price": 6.17,
+      "change_percent": 0.0
     },
     "COPXON": {
       "name": "COPXON",
-      "current_price": 60.61,
-      "previous_price": 61.6401,
-      "change_percent": -1.6712
+      "current_price": 60.9201,
+      "previous_price": 60.61,
+      "change_percent": 0.5116
     },
     "SPYX": {
       "name": "SPYX",
-      "current_price": 731.16,
-      "previous_price": 729.83,
-      "change_percent": 0.1822
+      "current_price": 733.67,
+      "previous_price": 731.16,
+      "change_percent": 0.3433
     },
     "ENA": {
       "name": "ENA",
-      "current_price": 0.12045,
-      "previous_price": 0.12411,
-      "change_percent": -2.949
+      "current_price": 0.12213,
+      "previous_price": 0.12045,
+      "change_percent": 1.3948
     },
     "PONS": {
       "name": "PONS",
-      "current_price": 0.14222,
-      "previous_price": 0.15022,
-      "change_percent": -5.3255
+      "current_price": 0.14191,
+      "previous_price": 0.14222,
+      "change_percent": -0.218
     },
     "HYPE": {
       "name": "HYPE",
-      "current_price": 65.99,
-      "previous_price": 66.74,
-      "change_percent": -1.1238
+      "current_price": 65.24,
+      "previous_price": 65.99,
+      "change_percent": -1.1365
     },
     "PI": {
       "name": "PI",
-      "current_price": 0.05204,
-      "previous_price": 0.05226,
-      "change_percent": -0.421
+      "current_price": 0.05132,
+      "previous_price": 0.05204,
+      "change_percent": -1.3836
     },
     "ONDO": {
       "name": "ONDO",
-      "current_price": 0.15402,
-      "previous_price": 0.18524,
-      "change_percent": -16.8538
+      "current_price": 0.15179,
+      "previous_price": 0.15402,
+      "change_percent": -1.4479
     },
     "NOT": {
       "name": "NOT",
-      "current_price": 0.000272,
-      "previous_price": 0.0002854,
-      "change_percent": -4.6952
+      "current_price": 0.0002774,
+      "previous_price": 0.000272,
+      "change_percent": 1.9853
     },
     "SEI": {
       "name": "SEI",
-      "current_price": 0.02935,
-      "previous_price": 0.03035,
-      "change_percent": -3.2949
+      "current_price": 0.02948,
+      "previous_price": 0.02935,
+      "change_percent": 0.4429
     },
     "SUI": {
       "name": "SUI",
-      "current_price": 0.5645,
-      "previous_price": 0.5816,
-      "change_percent": -2.9402
+      "current_price": 0.5611,
+      "previous_price": 0.5645,
+      "change_percent": -0.6023
     },
     "GOOGLX": {
       "name": "GOOGLX",
-      "current_price": 291.95,
-      "previous_price": 292.65,
-      "change_percent": -0.2392
+      "current_price": 292.04,
+      "previous_price": 291.95,
+      "change_percent": 0.0308
     },
     "BONK": {
       "name": "BONK",
-      "current_price": 1.904e-06,
-      "previous_price": 1.9805e-06,
-      "change_percent": -3.8627
+      "current_price": 1.9069e-06,
+      "previous_price": 1.904e-06,
+      "change_percent": 0.1523
     },
     "PEPE": {
       "name": "PEPE",
-      "current_price": 3.889e-06,
-      "previous_price": 4.003e-06,
-      "change_percent": -2.8479
+      "current_price": 3.903e-06,
+      "previous_price": 3.889e-06,
+      "change_percent": 0.36
     },
     "JUP": {
       "name": "JUP",
-      "current_price": 0.18666,
-      "previous_price": 0.19375,
-      "change_percent": -3.6594
+      "current_price": 0.18686,
+      "previous_price": 0.18666,
+      "change_percent": 0.1071
     },
     "PORTAL": {
       "name": "PORTAL",
-      "current_price": 0.015001,
-      "previous_price": 0.014574,
-      "change_percent": 2.9299
+      "current_price": 0.014696,
+      "previous_price": 0.015001,
+      "change_percent": -2.0332
     },
     "OP": {
       "name": "OP",
-      "current_price": 0.05874,
-      "previous_price": 0.06,
-      "change_percent": -2.1
+      "current_price": 0.05865,
+      "previous_price": 0.05874,
+      "change_percent": -0.1532
     },
     "BABYDOGE": {
       "name": "BABYDOGE",
-      "current_price": 2.093e-10,
-      "previous_price": 2.14e-10,
-      "change_percent": -2.1963
+      "current_price": 2.1e-10,
+      "previous_price": 2.093e-10,
+      "change_percent": 0.3344
     },
     "AERO": {
       "name": "AERO",
-      "current_price": 0.3907,
-      "previous_price": 0.4032,
-      "change_percent": -3.1002
+      "current_price": 0.3855,
+      "previous_price": 0.3907,
+      "change_percent": -1.3309
     },
     "SPCXX": {
       "name": "SPCXX",
-      "current_price": 152.15,
-      "previous_price": 155.76,
-      "change_percent": -2.3177
+      "current_price": 154.08,
+      "previous_price": 152.15,
+      "change_percent": 1.2685
     },
     "B2": {
       "name": "B2",
-      "current_price": 0.456,
-      "previous_price": 0.4242,
-      "change_percent": 7.4965
+      "current_price": 0.4584,
+      "previous_price": 0.456,
+      "change_percent": 0.5263
     },
     "APT": {
       "name": "APT",
-      "current_price": 0.3435,
-      "previous_price": 0.3579,
-      "change_percent": -4.0235
+      "current_price": 0.3464,
+      "previous_price": 0.3435,
+      "change_percent": 0.8443
     },
     "S": {
       "name": "S",
-      "current_price": 0.024,
-      "previous_price": 0.02462,
-      "change_percent": -2.5183
+      "current_price": 0.02407,
+      "previous_price": 0.024,
+      "change_percent": 0.2917
     },
     "HOODX": {
       "name": "HOODX",
-      "current_price": 74.95,
-      "previous_price": 74.89,
-      "change_percent": 0.0801
+      "current_price": 75.78,
+      "previous_price": 74.95,
+      "change_percent": 1.1074
     },
     "GRAM": {
       "name": "GRAM",
-      "current_price": 0.7213,
-      "previous_price": 0.7544,
-      "change_percent": -4.3876
+      "current_price": 0.7216,
+      "previous_price": 0.7213,
+      "change_percent": 0.0416
     },
     "NIGHT": {
       "name": "NIGHT",
-      "current_price": 0.03888,
-      "previous_price": 0.04036,
-      "change_percent": -3.667
+      "current_price": 0.03952,
+      "previous_price": 0.03888,
+      "change_percent": 1.6461
     },
     "QQQX": {
       "name": "QQQX",
-      "current_price": 675.06,
-      "previous_price": 680.11,
-      "change_percent": -0.7425
+      "current_price": 679.88,
+      "previous_price": 675.06,
+      "change_percent": 0.714
     }
   }
 }
